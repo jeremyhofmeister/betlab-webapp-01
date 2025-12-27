@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Dr. Sarah Chen",
+    "role": "Principal Investigator",
+    "focus": "Interventional neuroradiology, clinical outcomes research, and translational medicine."
+  },
+  {
+    "name": "Dr. Michael Rodriguez",
+    "role": "Senior Research Scientist",
+    "focus": "AI and machine learning for medical imaging, decision support systems."
+  },
+  {
+    "name": "Dr. Emma Thompson",
+    "role": "Robotics Engineer",
+    "focus": "Steerable devices, robotic navigation systems, and mechatronics."
+  },
+  {
+    "name": "Dr. James Park",
+    "role": "Computational Modeler",
+    "focus": "CFD simulations, patient-specific modeling, and 3D printing applications."
+  },
+  {
+    "name": "Dr. Lisa Anderson",
+    "role": "Clinical Research Coordinator",
+    "focus": "Clinical trials, patient registries, and outcomes data management."
+  },
+  {
+    "name": "Dr. Robert Kim",
+    "role": "Postdoctoral Researcher",
+    "focus": "Deep learning for image segmentation and automated analysis."
+  },
+  {
+    "name": "Dr. Maria Santos",
+    "role": "Biomedical Engineer",
+    "focus": "Device design, bench testing, and validation protocols."
+  },
+  {
+    "name": "Dr. David Lee",
+    "role": "Data Scientist",
+    "focus": "Statistical analysis, predictive modeling, and data visualization."
+  }
+]
+

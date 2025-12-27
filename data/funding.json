@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Swiss National Science Foundation",
+    "description": "Multi-year grant supporting AI-driven decision support systems in neuroendovascular procedures.",
+    "period": "2023-2027"
+  },
+  {
+    "name": "Swiss Heart Fundation",
+    "description": "Swiss Heart Fundation grant for patient-specific vascular modeling and 3D printing applications.",
+    "period": "2022-2026"
+  },
+  {
+    "name": "Geneva University Hospitals (HUG)",
+    "description": "Institutional funding for clinical research infrastructure and translational studies.",
+    "period": "Ongoing"
+  },
+  {
+    "name": "University of Geneva (UNIGE)",
+    "description": "Research excellence funding for robotics and steerable devices development.",
+    "period": "2023-2025"
+  },
+  {
+    "name": "Industry Partnership Program",
+    "description": "Collaborative research agreement with medical device manufacturers for validation studies.",
+    "period": "2024-2026"
+  }
+]
+

@@ -1,0 +1,75 @@
+[
+  {
+    "title": "Deep Learning for Automated Aneurysm Detection in Cerebral Angiography",
+    "authors": "Smith J, Doe A, Johnson B, et al.",
+    "venue": "Journal of Medical Imaging",
+    "year": 2024,
+    "link": "https://example.com/pub1",
+    "tags": ["AI", "Clinical"]
+  },
+  {
+    "title": "Robotic Navigation System for Steerable Catheters in Neuroendovascular Procedures",
+    "authors": "Brown C, Wilson D, Lee E, et al.",
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "year": 2024,
+    "link": "https://example.com/pub2",
+    "tags": ["Robotics", "Clinical"]
+  },
+  {
+    "title": "Patient-Specific 3D Printed Vascular Phantoms for Pre-Procedural Planning",
+    "authors": "Garcia M, Martinez F, Anderson K, et al.",
+    "venue": "Medical Engineering & Physics",
+    "year": 2023,
+    "link": "https://example.com/pub3",
+    "tags": ["Modeling", "Clinical"]
+  },
+  {
+    "title": "Computational Fluid Dynamics in Cerebral Aneurysm Treatment Planning",
+    "authors": "Taylor R, White S, Harris P, et al.",
+    "venue": "Journal of Biomechanics",
+    "year": 2023,
+    "link": "https://example.com/pub4",
+    "tags": ["Modeling", "AI"]
+  },
+  {
+    "title": "AI-Powered Real-Time Decision Support for Endovascular Stroke Treatment",
+    "authors": "Miller T, Davis L, Thompson N, et al.",
+    "venue": "Stroke",
+    "year": 2023,
+    "link": "https://example.com/pub5",
+    "tags": ["AI", "Clinical"]
+  },
+  {
+    "title": "Validation of Simulation-Based Training Platform for Interventional Neuroradiology",
+    "authors": "Clark O, Lewis H, Walker J, et al.",
+    "venue": "Academic Radiology",
+    "year": 2023,
+    "link": "https://example.com/pub6",
+    "tags": ["Clinical", "Modeling"]
+  },
+  {
+    "title": "Long-Term Outcomes Registry for Endovascular Aneurysm Treatment",
+    "authors": "Robinson A, Green B, Adams M, et al.",
+    "venue": "Journal of NeuroInterventional Surgery",
+    "year": 2022,
+    "link": "https://example.com/pub7",
+    "tags": ["Clinical"]
+  },
+  {
+    "title": "Machine Learning for Predicting Treatment Response in Acute Ischemic Stroke",
+    "authors": "Young K, King D, Scott R, et al.",
+    "venue": "Neuroradiology",
+    "year": 2022,
+    "link": "https://example.com/pub8",
+    "tags": ["AI", "Clinical"]
+  },
+  {
+    "title": "Design and Testing of Novel Steerable Microcatheter for Complex Vascular Access",
+    "authors": "Hall G, Baker J, Wright L, et al.",
+    "venue": "Medical Devices: Evidence and Research",
+    "year": 2022,
+    "link": "https://example.com/pub9",
+    "tags": ["Robotics", "Modeling"]
+  }
+]
+

@@ -1,0 +1,33 @@
+[
+  {
+    "title": "AI for Imaging & Decision Support",
+    "description": "Developing machine learning algorithms for automated image analysis, lesion detection, and real-time decision support systems to enhance diagnostic accuracy and procedural planning in neuroendovascular interventions.",
+    "icon": "ai"
+  },
+  {
+    "title": "Robotics & Steerable Devices",
+    "description": "Designing and validating next-generation steerable catheters and robotic systems for precise navigation through complex brain vasculature, improving safety and efficacy of endovascular procedures.",
+    "icon": "robotics"
+  },
+  {
+    "title": "Patient-Specific Vascular Twins",
+    "description": "Creating personalized 3D models of brain vasculature through advanced imaging, computational fluid dynamics, 3D printing, and bench testing to optimize treatment strategies for individual patients.",
+    "icon": "modeling"
+  },
+  {
+    "title": "Translational Validation & Training",
+    "description": "Bridging the gap between research and clinical practice through rigorous validation studies, simulation-based training platforms, and competency assessment tools for interventional neuroradiologists.",
+    "icon": "validation"
+  },
+  {
+    "title": "Interventional Neuroradiology Outcomes & Registries",
+    "description": "Maintaining comprehensive clinical registries and conducting outcomes research to evaluate long-term efficacy, safety, and quality of life following neuroendovascular interventions.",
+    "icon": "clinical"
+  },
+  {
+    "title": "Flow Modeling & Hemodynamics",
+    "description": "Advanced computational fluid dynamics simulations to understand blood flow patterns, predict treatment outcomes, and optimize device placement in complex vascular geometries.",
+    "icon": "modeling"
+  }
+]
+

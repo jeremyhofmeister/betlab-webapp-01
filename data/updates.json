@@ -1,0 +1,39 @@
+[
+  {
+    "date": "2024-03-15",
+    "title": "New Publication on AI-Driven Decision Support",
+    "content": "Our latest research on AI-powered imaging analysis for neuroendovascular procedures has been published in the Journal of Medical Imaging.",
+    "link": "#publications"
+  },
+  {
+    "date": "2024-02-28",
+    "title": "Robotics Workshop at UNIGE",
+    "content": "We hosted an international workshop on steerable devices and robotics in interventional neuroradiology, bringing together experts from across Europe.",
+    "link": null
+  },
+  {
+    "date": "2024-01-10",
+    "title": "Grant Award: Patient-Specific Vascular Modeling",
+    "content": "We're excited to announce a new research grant to advance our work on patient-specific vascular twins and 3D printing applications.",
+    "link": "#funding"
+  },
+  {
+    "date": "2023-12-05",
+    "title": "Clinical Validation Study Results",
+    "content": "Preliminary results from our translational validation study show promising outcomes for our simulation-based training platform.",
+    "link": null
+  },
+  {
+    "date": "2023-11-20",
+    "title": "Team Expansion",
+    "content": "We're thrilled to welcome two new researchers to our team, strengthening our expertise in computational modeling and clinical outcomes research.",
+    "link": "#team"
+  },
+  {
+    "date": "2023-10-15",
+    "title": "Conference Presentation at ESNR",
+    "content": "Our team presented three abstracts at the European Society of Neuroradiology annual meeting, covering AI, robotics, and clinical outcomes.",
+    "link": null
+  }
+]
+
